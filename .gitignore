@@ -1,5 +1,9 @@
-# Distribution metadata only. Release archives belong in release attachments.
+# Только метаданные распространения. Архивы — во вложениях релизов.
 *
 !/.gitignore
 !/README.md
 !/latest.json
+!/LICENSE.md
+!/SECURITY.md
+!/CONTRIBUTING.md
+!/CODE_OF_CONDUCT.md
