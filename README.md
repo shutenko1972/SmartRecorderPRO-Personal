@@ -16,7 +16,6 @@
 
 ## Постоянные страницы распространения
 
-- [GitVerse — основной репозиторий](https://gitverse.ru/VitalyShutenko/SmartRecorderPRO-Personal)
 - [GitFlic — зеркало](https://gitflic.ru/project/shutenko1972/smartrecorderpro-personal)
 - [latest.json — сведения о выпуске](latest.json)
 
