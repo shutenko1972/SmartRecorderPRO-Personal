@@ -1,0 +1,5 @@
+# Distribution metadata only. Release archives belong in release attachments.
+*
+!/.gitignore
+!/README.md
+!/latest.json
