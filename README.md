@@ -1,22 +1,38 @@
 # Smart Recorder PRO Personal
 
-**Status: preparation / Подготовка к выпуску.**
+**Статус: подготовка к коммерческому выпуску. Продажи и скачивание коммерческой сборки ещё не открыты.**
 
-This is the public distribution repository for the Personal edition of Smart Recorder PRO for Windows. No commercial build or activation licence is currently available here. Do not purchase or download a build based on this repository until an approved release is published.
+Отдельная редакция Windows-программы для QA-инженеров и разработчиков: запись действий в браузере, подготовка сценариев Playwright и Selenium, материалов для анализа ошибок и контекста проекта.
 
-Это публичный репозиторий распространения редакции Personal для Windows. Коммерческие сборки и лицензии пока не опубликованы. До утверждённого выпуска не приобретайте программу на основании этой страницы.
+## Комплект покупателя (планируемый)
 
-- Main distribution / Основная площадка: https://gitverse.ru/VitalyShutenko/SmartRecorderPRO-Personal
-- Mirror / Зеркало: https://gitflic.ru/project/shutenko1972/smartrecorderpro-personal
-- Release status / Статус выпуска: [latest.json](latest.json)
+- Готовая программа Windows x64 в архиве с необходимыми библиотеками.
+- Персональная неисключительная лицензия на одного пользователя и одну установку Windows в пределах согласованных версий.
+- Офлайн-активация подписанным файлом лицензии.
+- Инструкции по установке, активации и проверке обновлений.
+- Контрольная сумма SHA-256 архива.
 
-## Release policy / Регламент выпуска
+Исходный код и исключительные права автора не входят в комплект Personal. Браузер и драйвер предполагается устанавливать отдельно. Экспорт требует проверки на целевых сайтах. Окончательные условия лицензирования и поддержки будут указаны в утверждённом выпуске.
 
-1. Build and verify the Personal edition independently of the Source delivery, including licence enforcement, installation, upgrades and recovery. Confirm redistribution rights and provide required third-party notices.
-2. Obtain explicit owner approval before any commercial binary is published.
-3. Attach versioned ZIP archives and SHA-256 checksums to a new release on both hosts. Do not commit binaries, source code, customer data, licence files or signing keys.
-4. Verify that both downloaded archives are byte-identical and match the checksums; confirm anonymous download availability. Preserve prior released artifacts.
-5. Update latest.json only after the release, signatures and both downloads have been verified. A failed release must not replace the previous approved download.
-6. Synchronize master and release tags without rewriting published history. Customers use the repository's permanent page for current release information.
+## Постоянные страницы распространения
 
-This initial metadata does not grant a software licence. Final Personal licence terms and delivery instructions will be provided with the approved release. No claim is made that activation or updates are implemented yet.
+- [GitVerse — основной репозиторий](https://gitverse.ru/VitalyShutenko/SmartRecorderPRO-Personal)
+- [GitFlic — зеркало](https://gitflic.ru/project/shutenko1972/smartrecorderpro-personal)
+- [latest.json — сведения о выпуске](latest.json)
+
+Коммерческий архив не опубликован. Локальная кандидатная сборка не является коммерческим продуктом. Не приобретайте лицензию на основании этой страницы до утверждённого выпуска.
+
+## Регламент обновлений
+
+1. Каждый выпуск проходит сборку, проверку лицензирования, установки, обновления, восстановления и функций программы. Проверяются права на распространение сторонних компонентов.
+2. Коммерческая публикация выполняется только после разрешения правообладателя.
+3. Версионные ZIP и SHA-256 прикрепляются к новым релизам на обеих площадках, а не к истории Git.
+4. Проверяется анонимное скачивание, идентичность архивов и контрольных сумм.
+5. Сведения об актуальном выпуске обновляются только после проверки обоих архивов и подписанных метаданных. При сбое сохраняется предыдущий проверенный выпуск.
+6. Основная ветка и теги синхронизируются без перезаписи опубликованной истории. Постоянные адреса не меняются.
+
+Исходники, закрытые ключи, лицензии покупателей и рабочие данные не публикуются.
+
+## Правообладатель
+
+Виталий Шутенко (VitalyShutenko). Исключительные права на авторские материалы остаются у правообладателя. Страница не является офертой и не предоставляет лицензию. Права на сторонние компоненты регулируются их собственными лицензиями.
