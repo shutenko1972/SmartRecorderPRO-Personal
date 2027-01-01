@@ -10,7 +10,7 @@ Personal uses an individual signed offline licence for one user and one agreed W
 
 Commercial files are delivered through restricted cloud access after an agreed transaction. No delivery folder is linked yet. Public Git releases contain no commercial attachments. Third-party licence rights are preserved.
 
-Build 6 passed 219 test executions and 16 verification gates. The ZIP was extracted on Windows and all 1,290 file hashes matched. Testing on a separate Windows 11 installation is in progress.
+Build 6 passed 219 test executions and 16 verification gates. All 1,290 extracted files matched the build inventory. Activation, Chrome startup and the built-in form were verified on a Windows 11 virtual machine.
 
 The archive includes Chrome for Testing, ChromeDriver, Visual C++ libraries and Python. The built-in form works locally. External websites require connectivity. The EXE has no Authenticode signature.
 
@@ -20,4 +20,4 @@ See the [Russian documentation](README.md), [buyer guide](docs/BUYER_GUIDE.md), 
 
 SmartRecorderPRO-Personal-4.2.0-R6-OFFLINE-TEST.zip, 284559863 bytes. SHA-256 a37fe0b0f88fd03e00452376398619be8e0c6d2a4bd2ef93b7d3c09c36fe851d.
 
-The ZIP contains the application and its documentation. Third-party sources are supplied separately under their licences. The customer licence is issued individually. Public downloads are unavailable.
+The personalised ZIP adds a device-specific license.lic and START-HERE.txt to the base archive. Each personalised ZIP has its own checksum. Third-party sources are supplied separately under their licences. Public downloads are unavailable.

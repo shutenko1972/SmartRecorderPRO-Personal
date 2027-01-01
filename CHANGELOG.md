@@ -2,6 +2,10 @@
 
 ## 01.01.2027 · Personal 4.2.0, build 6
 
+RU — На виртуальной Windows 11 подтверждены активация, запуск браузера и открытие формы. Проверена распаковка персонального ZIP с лицензией и памяткой. Все 1 290 исходных файлов совпали с базовым архивом.
+
+EN — Verified activation, browser startup and the built-in form on a Windows 11 VM. The personalised ZIP includes a licence and quick-start instructions. All 1,290 original files matched the base archive.
+
 RU — Подготовлен один автономный ZIP с браузером, драйвером и библиотеками Visual C++. Уточнены инструкции по активации и проверке обновлений. Штатная проверка прошла 219 тестовых запусков и 16 контрольных проверок. Архив распакован в Windows, SHA-256 всех 1 290 файлов совпали с ведомостью сборки. Проверка на отдельной Windows 11 продолжается.
 
 EN — Prepared a single offline application ZIP including the browser, driver and Visual C++ libraries. Updated activation and update verification instructions. All 1,290 extracted files matched the build inventory. Windows 11 testing is in progress.
