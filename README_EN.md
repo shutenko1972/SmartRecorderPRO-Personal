@@ -2,7 +2,7 @@
 
 Windows x64 software for capturing and structuring browser actions as input for web test automation.
 
-Version 4.2.0, build 5, Windows file version 4.2.0.5. The local build is not published. Existing tag v4.2.0-r4 identifies the older build 4 and will not be moved.
+Version 4.2.0, build 6 for Windows x64. The offline build is under local evaluation. Tag v4.2.0-r4 identifies an earlier build.
 
 Records manual browser actions in a separate Chrome for Testing session and provides a log, scenario structure and analysis. Exports AI Package JSON, Playwright TypeScript and Selenium Python drafts. Generated tests need review, environment setup and assertions.
 
@@ -10,14 +10,14 @@ Personal uses an individual signed offline licence for one user and one agreed W
 
 Commercial files are delivered through restricted cloud access after an agreed transaction. No delivery folder is linked yet. Public Git releases contain no commercial attachments. Third-party licence rights are preserved.
 
-Build 5 passed 219 test executions and 16 verification gates. The 973-file application ZIP passed CRC checking and Windows extraction. Installation using the exact official browser archives and pinned SHA-256 values was checked separately. Full recording and replay on this exact EXE remain unverified.
+Build 6 passed 219 test executions and 16 verification gates. The ZIP was extracted on Windows and all 1,290 file hashes matched. Testing on a separate Windows 11 installation is in progress.
 
-Python is not required for running the packaged application. On first browser launch, the application downloads Chrome for Testing and matching ChromeDriver directly from Google, checks both SHA-256 values and installs them beside the EXE. Internet access is required once. Microsoft Visual C++ Redistributable x64 is installed separately. The EXE has no Authenticode signature.
+The archive includes Chrome for Testing, ChromeDriver, Visual C++ libraries and Python. The built-in form works locally. External websites require connectivity. The EXE has no Authenticode signature.
 
 See the [Russian documentation](README.md), [buyer guide](docs/BUYER_GUIDE.md), [user guide](docs/USER_GUIDE.md), [requirements](docs/REQUIREMENTS.md), [support](docs/SUPPORT.md) and [documentation history](CHANGELOG.md).
 
-## Prepared buyer bundle
+## Local evaluation archive
 
-SmartRecorderPRO-Personal-4.2.0-R5.zip, 42332685 bytes. SHA-256 87c9b834b42dab5b40d4f32a02244699f5ca038648ab6edc7181a686f99ed5fd.
+SmartRecorderPRO-Personal-4.2.0-R6-OFFLINE-TEST.zip, 284559863 bytes. SHA-256 a37fe0b0f88fd03e00452376398619be8e0c6d2a4bd2ef93b7d3c09c36fe851d.
 
-Contains the application and its documentation directly, with no nested delivery archive. Two third-party source ZIPs and SHA256SUMS.txt are supplied alongside it, at no additional charge. Buyers do not need to extract the source archives to run the application. The individual licence is issued separately; proprietary Python source and issuer tools are excluded. No attachment or cloud download is published yet.
+The ZIP contains the application and its documentation. Third-party sources are supplied separately under their licences. The customer licence is issued individually. Public downloads are unavailable.
