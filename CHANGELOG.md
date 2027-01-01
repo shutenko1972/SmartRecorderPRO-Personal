@@ -1,14 +1,20 @@
 # История публичной витрины / Public documentation history
 
+## 01.01.2027 · Personal 4.2.0, build 7
+
+RU — Автономный комплект содержит Chromium и ChromeDriver 162.0.8253.0, библиотеки Visual C++ и общий подписанный файл лицензии. Распакуйте весь ZIP и запустите EXE. Проверены 220 тестов, 16 контрольных проверок, запись в Chromium, CRC и SHA-256 всех 1 229 файлов. Обновлены инструкции и контрольные суммы.
+
+EN — The offline package includes Chromium and ChromeDriver 162.0.8253.0, Visual C++ libraries and a shared signed licence file. Extract the full ZIP and run the EXE. Passed 220 tests, 16 verification gates, Chromium recording, CRC and SHA-256 checks for all 1,229 files. Updated instructions and checksums.
+
 ## 01.01.2027 · Personal 4.2.0, build 6
 
 RU — На виртуальной Windows 11 подтверждены активация, запуск браузера и открытие формы. Проверена распаковка персонального ZIP с лицензией и памяткой. Все 1 290 исходных файлов совпали с базовым архивом.
 
 EN — Verified activation, browser startup and the built-in form on a Windows 11 VM. The personalised ZIP includes a licence and quick-start instructions. All 1,290 original files matched the base archive.
 
-RU — Подготовлен один автономный ZIP с браузером, драйвером и библиотеками Visual C++. Уточнены инструкции по активации и проверке обновлений. Штатная проверка прошла 219 тестовых запусков и 16 контрольных проверок. Архив распакован в Windows, SHA-256 всех 1 290 файлов совпали с ведомостью сборки. Проверка на отдельной Windows 11 продолжается.
+RU — Подготовлен один автономный ZIP с браузером, драйвером и библиотеками Visual C++. Уточнены инструкции по активации и проверке обновлений. Штатная проверка прошла 219 тестовых запусков и 16 контрольных проверок. Архив распакован в Windows, SHA-256 всех 1 290 файлов совпали с ведомостью сборки.
 
-EN — Prepared a single offline application ZIP including the browser, driver and Visual C++ libraries. Updated activation and update verification instructions. All 1,290 extracted files matched the build inventory. Windows 11 testing is in progress.
+EN — Prepared a single offline application ZIP including the browser, driver and Visual C++ libraries. Updated activation and update verification instructions. All 1,290 extracted files matched the build inventory.
 
 ## Personal 4.2.0, build 5 — историческая запись / history
 

@@ -1,21 +1,25 @@
 {
   "schema_version": 1,
   "product": "Smart Recorder PRO Personal",
-  "status": "preparation",
-  "release": null,
+  "status": "release_metadata",
+  "release": "v4.2.0-r7",
   "distribution": {
     "mode": "restricted_cloud",
     "folder_url": null,
     "version": "4.2.0",
-    "build": 6,
-    "tag": null,
+    "build": 7,
+    "tag": "v4.2.0-r7",
     "public_download": false,
-    "local_evaluation": {
-      "filename": "SmartRecorderPRO-Personal-4.2.0-R6-OFFLINE-TEST.zip",
-      "size_bytes": 284559863,
-      "sha256": "a37fe0b0f88fd03e00452376398619be8e0c6d2a4bd2ef93b7d3c09c36fe851d",
-      "files": 1290,
-      "individual_licence_included": false
+    "archive": {
+      "filename": "SmartRecorderPRO-Personal-4.2.0-R7.zip",
+      "size_bytes": 398769926,
+      "sha256": "fa852d68796a27bd92fb2ce2e88fb15a1ff15e522077d53144d8cbfc662cff78",
+      "files": 1229,
+      "shared_licence_included": true
+    },
+    "executable": {
+      "filename": "SmartRecorderPRO-Personal.exe",
+      "sha256": "577ee7be5251980149d23aa9707adcb93dece1caa760321822b1f49eb9c70f2e"
     }
   }
 }
