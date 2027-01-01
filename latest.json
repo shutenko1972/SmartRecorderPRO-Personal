@@ -7,19 +7,14 @@
     "mode": "restricted_cloud",
     "folder_url": null,
     "version": "4.2.0",
-    "build": 5,
+    "build": 6,
     "tag": null,
-    "planned_tag": "v4.2.0-r5",
     "public_download": false,
-    "buyer_bundle": {
-      "filename": "SmartRecorderPRO-Personal-4.2.0-R5.zip",
-      "size_bytes": 42332685,
-      "sha256": "87c9b834b42dab5b40d4f32a02244699f5ca038648ab6edc7181a686f99ed5fd",
-      "status": "prepared_locally",
-      "includes": [
-        "application_and_docs"
-      ],
-      "separate_third_party_source_archives": 2,
+    "local_evaluation": {
+      "filename": "SmartRecorderPRO-Personal-4.2.0-R6-OFFLINE-TEST.zip",
+      "size_bytes": 284559863,
+      "sha256": "a37fe0b0f88fd03e00452376398619be8e0c6d2a4bd2ef93b7d3c09c36fe851d",
+      "files": 1290,
       "individual_licence_included": false
     }
   }
