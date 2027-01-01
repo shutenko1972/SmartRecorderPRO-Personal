@@ -2,5 +2,13 @@
   "schema_version": 1,
   "product": "Smart Recorder PRO Personal",
   "status": "preparation",
-  "release": null
+  "release": null,
+  "distribution": {
+    "mode": "restricted_cloud",
+    "folder_url": null,
+    "version": "4.2.0",
+    "build": 4,
+    "tag": "v4.2.0-r4",
+    "public_download": false
+  }
 }
