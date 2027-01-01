@@ -9,6 +9,20 @@
     "version": "4.2.0",
     "build": 4,
     "tag": "v4.2.0-r4",
-    "public_download": false
+    "public_download": false,
+    "buyer_bundle": {
+      "filename": "SmartRecorderPRO-Personal-4.2.0-R4-Buyer.zip",
+      "size_bytes": 162153602,
+      "sha256": "2b547c35f3d8182c66f121ef7b8366aa9269055579aecf288d139968249f179e",
+      "status": "prepared_locally",
+      "includes": [
+        "application_zip",
+        "qt_sources_zip",
+        "runtime_sources_zip",
+        "inner_sha256sums",
+        "start_here"
+      ],
+      "individual_licence_included": false
+    }
   }
 }

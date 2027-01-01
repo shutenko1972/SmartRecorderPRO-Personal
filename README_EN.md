@@ -15,3 +15,9 @@ The documented final package passed 217 test executions, 16 checks and validatio
 Python is not required for running the packaged application. Chrome for Testing, matching ChromeDriver and Microsoft Visual C++ Redistributable x64 are prepared separately. The EXE has no Authenticode signature.
 
 See the [Russian documentation](README.md), [buyer guide](docs/BUYER_GUIDE.md), [user guide](docs/USER_GUIDE.md), [requirements](docs/REQUIREMENTS.md), [support](docs/SUPPORT.md) and [documentation history](CHANGELOG.md).
+
+## Prepared buyer bundle
+
+SmartRecorderPRO-Personal-4.2.0-R4-Buyer.zip, 162153602 bytes. SHA-256 2b547c35f3d8182c66f121ef7b8366aa9269055579aecf288d139968249f179e.
+
+Contains the unchanged application ZIP, Qt sources ZIP, runtime sources ZIP, inner SHA256SUMS.txt and START-HERE.txt. The individual customer licence is issued separately. No proprietary Python source or issuer tools are supplied. Compiled application code and its required HTML test form remain. Package integrity and hashes were checked without rerunning the application. No attachment or cloud download is published yet.
