@@ -1,9 +1,18 @@
-# Только метаданные распространения. Архивы — во вложениях релизов.
+# Public documentation only. Commercial files stay in restricted cloud storage.
 *
 !/.gitignore
+!/AGENTS.md
 !/README.md
-!/latest.json
+!/README_EN.md
+!/CHANGELOG.md
 !/LICENSE.md
 !/SECURITY.md
 !/CONTRIBUTING.md
 !/CODE_OF_CONDUCT.md
+!/SHA256SUMS.txt
+!/latest.json
+!/docs/
+!/docs/BUYER_GUIDE.md
+!/docs/USER_GUIDE.md
+!/docs/REQUIREMENTS.md
+!/docs/SUPPORT.md
