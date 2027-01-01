@@ -1,4 +1,4 @@
 e33adf27772ef0dcb0c7b8323b43b5ea80ac5e50f002c69312d091799327f41a  SmartRecorderPRO-Personal-4.2.0-R4.zip
 58facab5e1cc1fb80551b9b3e3642e5a84dc3b3f56486876d55b1c63a0a2a1a2  SmartRecorderPRO-Personal-4.2.0-R4-Qt-sources.zip
 b505a0f8001a759ec657a3307b581b57e4c148439803ea7e2c8bb54a5ee3d474  SmartRecorderPRO-Personal-4.2.0-R4-runtime-sources.zip
-2b547c35f3d8182c66f121ef7b8366aa9269055579aecf288d139968249f179e  SmartRecorderPRO-Personal-4.2.0-R4-Buyer.zip
+87c9b834b42dab5b40d4f32a02244699f5ca038648ab6edc7181a686f99ed5fd  SmartRecorderPRO-Personal-4.2.0-R5.zip
