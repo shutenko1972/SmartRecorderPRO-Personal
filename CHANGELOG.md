@@ -1,6 +1,12 @@
 # История публичной витрины / Public documentation history
 
-## 01.01.2027 · Personal 4.2.0, build 7
+## 02.01.2027 · Personal 4.2.0, build 7 — актуализация / current package audit
+
+RU — Текущий ZIP отличается от ранее описанного комплекта R7. SmartRecorderPRO-Personal-4.2.0-R7.zip — 397 683 151 байт, 1 186 файлов. SHA-256: b68748377bc572eac5c9b073453a4f20095471adc36391620d7c2fd74486de7d. Все 1 186 файлов совпали с локальной ведомостью SHA-256, CRC пройдена. Имя EXE: SmartRecorderPRO-Personal-4.2.0-R7.exe. Ранее полученные 220/220 тестовых запусков и 16/16 контрольных проверок относятся к исходникам; запись и проверка 1 229 файлов — к прежней упаковке. Коммерческая выдача пока не открыта, необходимы приёмка точного EXE и проверка уведомлений Chromium.
+
+EN — The current R7 ZIP differs from the previously documented package. SmartRecorderPRO-Personal-4.2.0-R7.zip — 397,683,151 bytes, 1186 files. SHA-256: b68748377bc572eac5c9b073453a4f20095471adc36391620d7c2fd74486de7d. All 1,186 files match the local SHA-256 inventory and CRC checks passed. Executable: SmartRecorderPRO-Personal-4.2.0-R7.exe. The earlier 220/220 tests and 16/16 gates apply to the project; recording and 1,229 file checks apply to the previous package. Commercial delivery remains closed pending exact-package acceptance and Chromium notice review.
+
+## 01.01.2027 · Personal 4.2.0, build 7 — предыдущая упаковка / previous package
 
 RU — Автономный комплект содержит Chromium и ChromeDriver 162.0.8253.0, библиотеки Visual C++ и общий подписанный файл лицензии. Распакуйте весь ZIP и запустите EXE. Проверены 220 тестов, 16 контрольных проверок, запись в Chromium, CRC и SHA-256 всех 1 229 файлов. Обновлены инструкции и контрольные суммы.
 
