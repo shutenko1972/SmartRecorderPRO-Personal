@@ -1,2 +1,2 @@
-fa852d68796a27bd92fb2ce2e88fb15a1ff15e522077d53144d8cbfc662cff78  SmartRecorderPRO-Personal-4.2.0-R7.zip
-577ee7be5251980149d23aa9707adcb93dece1caa760321822b1f49eb9c70f2e  SmartRecorderPRO-Personal.exe
+b68748377bc572eac5c9b073453a4f20095471adc36391620d7c2fd74486de7d  SmartRecorderPRO-Personal-4.2.0-R7.zip
+688d24a788ee4603bc6b6625650a6fa7d1b6e0f0e5b322f6bc5f81e4d9031189  SmartRecorderPRO-Personal-4.2.0-R7.exe
